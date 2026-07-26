@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- DEMO: remove noindex when site goes live -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Renz Auto Repair — The Forever Mechanic in Clearwater, FL</title>
+<meta name="description" content="Renz Auto Repair is the Clearwater shop people call their forever mechanic. Honest diagnostics, brakes &amp; safety checks, and fair prices that earn loyal customers. 4.8 stars across 102 Google reviews.">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Renz Auto Repair — The Forever Mechanic in Clearwater, FL">
+<meta property="og:description" content="The shop Clearwater keeps coming back to. Straight answers, careful safety checks, and fair prices. 4.8 stars, 102 Google reviews.">
+<meta property="og:url" content="https://wilsonramstead.github.io/renz-auto-repair/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1732885787638-db5ae05bb707?auto=format&fit=crop&w=1200&h=630&q=70">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Renz Auto Repair — The Forever Mechanic in Clearwater, FL">
+<meta name="twitter:description" content="The shop Clearwater keeps coming back to. Straight answers, careful safety checks, and fair prices.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1732885787638-db5ae05bb707?auto=format&fit=crop&w=1200&h=630&q=70">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Genos:wght@400;500;600;700;800&family=Niramit:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Renz Auto Repair",
+  "image": "https://images.unsplash.com/photo-1732885787638-db5ae05bb707?auto=format&fit=crop&w=1200&h=630&q=70",
+  "url": "https://wilsonramstead.github.io/renz-auto-repair/",
+  "telephone": "+17274476573",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1668 N Hercules Ave, Unit B",
+    "addressLocality": "Clearwater",
+    "addressRegion": "FL",
+    "postalCode": "33765",
+    "addressCountry": "US"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "102"
+  }
+}
+</script>
+
+<style>
+  :root{
+    --bg:#1d0e18;          /* aubergine near-black — dark ground */
+    --bg-2:#2a1424;        /* plum panel */
+    --paper:#f7f0e7;       /* warm bone — page base */
+    --paper-2:#fffaf2;     /* card surface */
+    --cream:#efe3d3;       /* warm cream band */
+    --cream-line:#e4d5c0;  /* hairline on cream */
+    --ink:#2a1a22;         /* warm plum-brown near-black — body text */
+    --wine:#8c2452;        /* plum-wine — primary brand */
+    --wine-deep:#6c1a3d;   /* pressed / hover */
+    --wine-soft:#b9718f;   /* lighter wine */
+    --wine-tint:#f3e2e9;   /* pale wine wash */
+    --amber:#e79a2f;       /* warm amber — stars & accents */
+    --amber-soft:#f2c37a;  /* soft amber */
+    --line:#e7dccc;        /* warm border */
+    --muted:#6f5a63;       /* soft plum-brown text */
+    --shadow:0 14px 38px rgba(29,14,24,.16);
+    --shadow-sm:0 5px 16px rgba(29,14,24,.11);
+  }
+
+  *{box-sizing:border-box}
+  html,body{overflow-x:clip;margin:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Niramit",Georgia,serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:"Genos",Georgia,serif;font-weight:700;line-height:1;letter-spacing:.2px;overflow-wrap:break-word}
+  p{overflow-wrap:break-word}
+  a{color:var(--wine-deep)}
+  img{max-width:100%;display:block}
+  .wrap{width:100%;max-width:1090px;margin-inline:auto;padding-inline:22px}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:.5em;
+    font-family:"Niramit",serif;font-weight:700;font-size:1rem;
+    text-decoration:none;border-radius:12px;
+    padding-top:.8em;padding-bottom:.8em;padding-left:1.25em;padding-right:1.25em;
+    border:2px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease,box-shadow .15s ease,border-color .15s ease;
+    min-width:0;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-call{background:var(--wine);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-call:hover{background:var(--wine-deep)}
+  .btn-text{background:var(--paper-2);color:var(--ink);border-color:var(--line)}
+  .btn-text:hover{border-color:var(--wine-soft);color:var(--wine-deep)}
+  .btn-lg{font-size:1.06rem;padding-top:.92em;padding-bottom:.92em;padding-left:1.4em;padding-right:1.4em}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(247,240,231,.93);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .hrow{display:flex;align-items:center;gap:14px;justify-content:space-between;
+    padding-top:11px;padding-bottom:11px}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0;text-decoration:none;color:var(--ink)}
+  .brand-mark{
+    flex:0 0 auto;width:44px;height:44px;border-radius:12px;
+    background:var(--wine);color:#fff;display:grid;place-items:center;
+    font-family:"Genos",serif;font-weight:800;font-size:1.5rem;box-shadow:var(--shadow-sm)
+  }
+  .brand-name{font-family:"Genos",serif;font-weight:700;font-size:1.62rem;line-height:.92;color:var(--ink);min-width:0}
+  .brand-name small{display:block;font-family:"Niramit",serif;font-weight:600;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--wine-deep);margin-top:4px}
+  .hrow .btn{white-space:nowrap}
+  .hcall-txt{display:inline}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;color:#f6ece0;overflow:hidden;background:var(--bg)}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.4}
+  .hero-bg::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(29,14,24,.6) 0%,rgba(29,14,24,.76) 55%,rgba(29,14,24,.93) 100%),
+               radial-gradient(120% 92% at 82% 8%,rgba(140,36,82,.42),transparent 58%)}
+  .hero-inner{position:relative;z-index:1;padding-top:78px;padding-bottom:82px}
+  .eyebrow{display:inline-flex;align-items:center;gap:9px;
+    font-family:"Niramit",serif;font-weight:700;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--amber-soft);background:rgba(140,36,82,.32);border:1px solid rgba(242,195,122,.28);
+    padding:.5em 1em;border-radius:999px}
+  .hero h1{font-size:clamp(2.9rem,8.4vw,5.6rem);margin:20px 0 0;color:#fdf6ec;max-width:15ch;letter-spacing:.5px}
+  .hero h1 .hl{color:var(--amber)}
+  .hero-sub{font-family:"Niramit",serif;font-size:clamp(1.06rem,2.4vw,1.3rem);max-width:46ch;margin:18px 0 0;color:#eaddce;line-height:1.6}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+  .hero-cta .btn-text{background:rgba(246,236,224,.08);color:#fdf6ec;border-color:rgba(242,195,122,.4)}
+  .hero-cta .btn-text:hover{border-color:var(--amber);color:#fff}
+
+  .ratechip{display:inline-flex;align-items:center;gap:11px;margin-top:28px;
+    background:rgba(246,236,224,.09);border:1px solid rgba(242,195,122,.24);border-radius:13px;
+    padding-top:11px;padding-bottom:11px;padding-left:15px;padding-right:17px}
+  .ratechip .stars{color:var(--amber);letter-spacing:2px;font-size:1.05rem}
+  .ratechip b{font-family:"Genos",serif;font-weight:700;font-size:1.5rem;color:#fdf6ec;line-height:1}
+  .ratechip span{font-size:.9rem;color:#e2d3c2}
+
+  /* ---------- trust strip ---------- */
+  .strip{background:var(--wine)}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+    padding-top:24px;padding-bottom:24px}
+  .stat{text-align:center;min-width:0}
+  .stat b{display:block;font-family:"Genos",serif;font-weight:700;font-size:2.1rem;color:#fff;line-height:.9}
+  .stat span{display:block;font-family:"Niramit",serif;font-size:.82rem;margin-top:7px;color:#f0d6e0;letter-spacing:.02em}
+
+  /* ---------- sections ---------- */
+  section{padding-top:70px;padding-bottom:70px}
+  .sec-head{max-width:62ch}
+  .kicker{font-family:"Niramit",serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+    font-size:.74rem;color:var(--wine-deep)}
+  h2{font-size:clamp(2.2rem,5.4vw,3.4rem);margin:8px 0 0}
+  .lead{color:var(--muted);font-size:1.08rem;margin-top:14px;max-width:58ch}
+
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .svc{background:var(--paper-2);border:1px solid var(--line);border-radius:16px;
+    padding-top:26px;padding-bottom:26px;padding-left:22px;padding-right:22px;
+    box-shadow:var(--shadow-sm);min-width:0;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+  .svc:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--wine-soft)}
+  .svc .ic{width:46px;height:46px;border-radius:12px;background:var(--wine-tint);color:var(--wine-deep);
+    display:grid;place-items:center;margin-bottom:15px}
+  .svc .ic svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.9}
+  .svc h3{font-size:1.5rem;margin:0 0 5px;line-height:1}
+  .svc p{margin:0;color:var(--muted);font-size:.98rem}
+
+  /* loyalty / how we work band */
+  .promise{background:var(--cream);border-top:1px solid var(--cream-line);border-bottom:1px solid var(--cream-line)}
+  .promise-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:46px;align-items:center}
+  .promise-media{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);min-width:0;
+    aspect-ratio:4/3;border:1px solid var(--cream-line)}
+  .promise-media img{width:100%;height:100%;object-fit:cover}
+  .promise-media .tag{position:absolute;left:14px;bottom:14px;background:rgba(29,14,24,.82);color:#f6ece0;
+    font-family:"Niramit",serif;font-size:.72rem;padding:.5em .8em;border-radius:8px}
+  .plist{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:20px}
+  .plist li{display:flex;gap:15px;min-width:0}
+  .plist .num{flex:0 0 auto;width:40px;height:40px;border-radius:12px;background:var(--wine);color:#fff;
+    display:grid;place-items:center;font-family:"Genos",serif;font-weight:700;font-size:1.35rem}
+  .plist h3{font-size:1.28rem;margin:1px 0 3px;line-height:1}
+  .plist p{margin:0;color:var(--muted);font-size:.98rem}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  .gcard{border-radius:16px;overflow:hidden;position:relative;box-shadow:var(--shadow-sm);
+    border:1px solid var(--line);min-width:0;aspect-ratio:4/5;background:var(--bg-2)}
+  .gcard img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+  .gcard:hover img{transform:scale(1.05)}
+  .gcard .cap{position:absolute;left:0;right:0;bottom:0;padding:16px 16px 13px;color:#fdf6ec;
+    background:linear-gradient(180deg,transparent,rgba(29,14,24,.86));
+    font-family:"Genos",serif;font-weight:700;font-size:1.4rem;line-height:1}
+  .gal-note{margin-top:16px;font-size:.86rem;color:var(--muted);font-style:italic}
+
+  /* reviews */
+  .reviews{background:var(--bg);color:#efe2d3}
+  .reviews .kicker{color:var(--amber)}
+  .reviews h2{color:#fdf6ec}
+  .reviews .lead{color:#d5c4b3}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+  .rev{background:rgba(246,236,224,.05);border:1px solid rgba(242,195,122,.16);border-radius:16px;
+    padding-top:24px;padding-bottom:24px;padding-left:24px;padding-right:24px;min-width:0;
+    display:flex;flex-direction:column}
+  .rev .stars{color:var(--amber);letter-spacing:2px;font-size:1rem}
+  .rev blockquote{margin:14px 0 0;font-size:1rem;line-height:1.62;color:#f1e6d8;font-family:"Niramit",serif}
+  .rev .who{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:11px}
+  .rev .av{width:40px;height:40px;border-radius:12px;background:var(--wine);color:#fff;
+    display:grid;place-items:center;font-family:"Genos",serif;font-weight:700;font-size:1.2rem;flex:0 0 auto}
+  .rev .who b{display:block;font-family:"Niramit",serif;font-weight:700;font-size:.96rem;color:#fdf6ec}
+  .rev .who span{font-size:.8rem;color:#c6b19c}
+
+  /* visit / cta */
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}
+  .infocard{background:var(--paper-2);border:1px solid var(--line);border-radius:18px;
+    padding-top:28px;padding-bottom:28px;padding-left:28px;padding-right:28px;box-shadow:var(--shadow-sm)}
+  .infocard h3{font-size:1.7rem;margin:0 0 4px;line-height:1}
+  .inforow{display:flex;gap:13px;align-items:flex-start;padding-top:15px;padding-bottom:15px;
+    border-top:1px solid var(--line);min-width:0}
+  .inforow:first-of-type{border-top:0;padding-top:6px}
+  .inforow .ic{flex:0 0 auto;width:40px;height:40px;border-radius:11px;background:var(--wine-tint);
+    color:var(--wine-deep);display:grid;place-items:center}
+  .inforow .ic svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9}
+  .inforow b{display:block;font-family:"Niramit",serif;font-weight:700}
+  .inforow a{color:var(--wine-deep);text-decoration:none;overflow-wrap:break-word}
+  .inforow a:hover{text-decoration:underline}
+  .inforow span{color:var(--muted);font-size:.95rem}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+
+  .maplink{display:block;margin-top:18px;border-radius:18px;overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);text-decoration:none;position:relative;background:var(--cream)}
+  .maplink .mimg{aspect-ratio:16/9;position:relative;overflow:hidden}
+  .maplink .mimg img{width:100%;height:100%;object-fit:cover;opacity:.92}
+  .maplink .mbar{display:flex;align-items:center;gap:11px;padding:15px 18px;background:var(--paper-2)}
+  .maplink .mbar b{font-family:"Niramit",serif;font-weight:700;font-size:.98rem;color:var(--ink)}
+  .maplink .mbar span{font-size:.85rem;color:var(--muted)}
+  .maplink .pin{margin-left:auto;color:var(--wine-deep);font-weight:700;font-size:.9rem;white-space:nowrap}
+
+  /* footer */
+  footer.site{background:var(--bg);color:#c9b7a8;padding-top:50px;padding-bottom:40px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:32px}
+  footer.site .brand-name{color:#fdf6ec}
+  footer.site .brand-name small{color:var(--amber)}
+  footer .fcol h4{font-family:"Genos",serif;font-weight:700;font-size:1.3rem;color:#f1e6d8;margin:0 0 10px;line-height:1}
+  footer .fcol a{color:#c9b7a8;text-decoration:none;display:block;margin-bottom:8px;font-size:.95rem;overflow-wrap:break-word}
+  footer .fcol a:hover{color:var(--amber)}
+  footer .fcol p{margin:0 0 8px;font-size:.95rem;color:#c9b7a8}
+  .foot-note{margin-top:34px;padding-top:22px;border-top:1px solid rgba(242,195,122,.14);
+    display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.84rem;color:#a08d7e}
+  .foot-note a{color:var(--amber);text-decoration:none}
+  .foot-note a:hover{text-decoration:underline}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:900px){
+    .promise-grid,.visit-grid{grid-template-columns:1fr;gap:32px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .svc-grid{grid-template-columns:1fr 1fr}
+    .rev-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .strip .wrap{grid-template-columns:1fr 1fr;gap:22px 14px}
+    .gal{grid-template-columns:1fr 1fr}
+    .hcall-txt{display:none}
+  }
+  @media (max-width:560px){
+    .brand-name{white-space:normal;font-size:1.28rem;line-height:1.05;max-width:11em}
+    .brand-name small{font-size:.58rem}
+    .brand-mark{width:40px;height:40px;font-size:1.3rem}
+    .hero-inner{padding-top:54px;padding-bottom:60px}
+  }
+  @media (max-width:440px){
+    .svc-grid,.gal,.foot-grid{grid-template-columns:1fr}
+    body{font-size:16px}
+  }
+  :focus-visible{outline:3px solid var(--wine-soft);outline-offset:2px;border-radius:4px}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap hrow">
+    <a class="brand" href="#top" aria-label="Renz Auto Repair home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-name">Renz Auto Repair<small>Auto Repair &middot; Clearwater, FL</small></span>
+    </a>
+    <a class="btn btn-call" href="tel:+17274476573" aria-label="Call Renz Auto Repair at (727) 447-6573"><span aria-hidden="true">&#9742;</span> <span class="hcall-txt">(727) 447-6573</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="padding:0">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1732885787638-db5ae05bb707?auto=format&fit=crop&w=1600&q=68" alt="">
+    </div>
+    <div class="wrap hero-inner">
+      <span class="eyebrow"><span aria-hidden="true">&#9733;</span> Clearwater's most-referred auto shop</span>
+      <h1>Your <span class="hl">forever</span> mechanic.</h1>
+      <p class="hero-sub">The kind of shop people don't leave &mdash; straight diagnostics, careful safety checks, and prices that stay fair. It's why so many Clearwater drivers call Renz their #1 referral.</p>
+      <div class="hero-cta">
+        <a class="btn btn-call btn-lg" href="tel:+17274476573"><span aria-hidden="true">&#9742;</span> Call (727) 447-6573</a>
+        <a class="btn btn-text btn-lg" href="sms:+17274476573"><span aria-hidden="true">&#9993;</span> Text us</a>
+      </div>
+      <div class="ratechip">
+        <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <b>4.8</b>
+        <span>from 102 Google reviews</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div class="strip">
+    <div class="wrap">
+      <div class="stat"><b>4.8&#9733;</b><span>Google rating</span></div>
+      <div class="stat"><b>102</b><span>Customer reviews</span></div>
+      <div class="stat"><b>#1</b><span>Referral, again and again</span></div>
+      <div class="stat"><b>Fair</b><span>Prices, every visit</span></div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="wrap reveal">
+    <div class="sec-head">
+      <span class="kicker">What we do</span>
+      <h2>Full-service repair, done honestly.</h2>
+      <p class="lead">From a check-engine light to brakes, belts and everything in between &mdash; the same standard every time: find what's actually wrong, tell you straight, and fix it at a fair price.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M12 8v4l3 2"/></svg></div>
+        <h3>Diagnostics</h3>
+        <p>Check-engine lights, warning codes and odd noises &mdash; tracked down to the real cause before anyone touches a wrench.</p>
+      </div>
+      <div class="svc">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></div>
+        <h3>Brakes &amp; Safety Checks</h3>
+        <p>Pads, rotors, calipers and fluid &mdash; inspected honestly and never oversold. The stuff you never want to gamble on.</p>
+      </div>
+      <div class="svc">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L4 17v3h3l5.3-5.3a4 4 0 005.4-5.4l-2.6 2.6-2-2 2.6-2.6z"/></svg></div>
+        <h3>General Repair</h3>
+        <p>Suspension, belts, starting and charging, drivability &mdash; the everyday fixes that keep you safely on the road.</p>
+      </div>
+      <div class="svc">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6"/></svg></div>
+        <h3>Maintenance &amp; Tune-Ups</h3>
+        <p>Oil, fluids, filters and scheduled service &mdash; small work now that saves you the big bills later.</p>
+      </div>
+      <div class="svc">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Cooling &amp; A/C</h3>
+        <p>Overheating, leaks, radiators and cold-air fixes &mdash; kept ahead of the Florida heat before it strands you.</p>
+      </div>
+      <div class="svc">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/></svg></div>
+        <h3>Pre-Trip Inspections</h3>
+        <p>Heading out of town? A careful once-over on tires, brakes and fluids so nothing surprises you on the road.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOYALTY / WHY PEOPLE STAY -->
+  <section class="promise">
+    <div class="wrap promise-grid reveal">
+      <div class="promise-media">
+        <img src="https://images.unsplash.com/photo-1623220940666-f4bcc07aaed9?auto=format&fit=crop&w=900&q=70" alt="A mechanic's hands working on an engine component in the shop" loading="lazy">
+        <span class="tag">Representative photo &mdash; swapped for shots of the shop after launch</span>
+      </div>
+      <div>
+        <span class="kicker">Why people stay</span>
+        <h2>The shop you won't want to leave.</h2>
+        <p class="lead">Ask around Clearwater and the same shop keeps coming up &mdash; from families who've trusted it for years to the barbershop right next door. Here's what earns that kind of loyalty.</p>
+        <ul class="plist">
+          <li>
+            <span class="num">1</span>
+            <div>
+              <h3>Fair prices you can count on</h3>
+              <p>Honest quotes and no upselling &mdash; and if it's a quick, minor fix, don't be surprised to drive off without a bill.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <div>
+              <h3>Safety gets the extra mile</h3>
+              <p>Brakes, tires and anything that keeps you safe get a careful, thorough look &mdash; because that's the part you can't see going wrong.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <div>
+              <h3>Straight answers, every time</h3>
+              <p>You'll hear what's actually wrong in plain English &mdash; which is exactly why customers keep sending their friends and family.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="wrap reveal">
+    <div class="sec-head">
+      <span class="kicker">In the bay</span>
+      <h2>Real work, done right.</h2>
+      <p class="lead">A look at the kind of jobs that roll through &mdash; from brakes and safety work to diagnostics and everyday repair.</p>
+    </div>
+    <div class="gal">
+      <div class="gcard">
+        <img src="https://images.unsplash.com/photo-1573939843624-b22996c1a31c?auto=format&fit=crop&w=600&h=750&q=70" alt="Close-up of a wheel and brake caliper during a brake service" loading="lazy">
+        <span class="cap">Brakes &amp; Safety</span>
+      </div>
+      <div class="gcard">
+        <img src="https://images.unsplash.com/photo-1613984183177-5afc9f80716a?auto=format&fit=crop&w=600&h=750&q=70" alt="Engine bay opened up for diagnostics and repair" loading="lazy">
+        <span class="cap">Diagnostics &amp; Repair</span>
+      </div>
+      <div class="gcard">
+        <img src="https://images.unsplash.com/photo-1624561194207-fca26d55de5a?auto=format&fit=crop&w=600&h=750&q=70" alt="A workbench with wrenches on the wall lit by a warm work lamp" loading="lazy">
+        <span class="cap">At the Bench</span>
+      </div>
+    </div>
+    <p class="gal-note">Photos shown are representative of the work &mdash; we'll swap in pictures of Renz Auto Repair and real jobs once the site goes live.</p>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews">
+    <div class="wrap reveal">
+      <div class="sec-head">
+        <span class="kicker">What Clearwater says</span>
+        <h2>4.8 stars, and the reviews sound like this.</h2>
+        <p class="lead">Real reviews from Renz Auto Repair customers on Google.</p>
+      </div>
+      <div class="rev-grid">
+        <div class="rev">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>&ldquo;Wouldn't dream of going anywhere else. Honest, fair, and does incredible work &mdash; my forever mechanic and my #1 referral to everyone I know.&rdquo;</blockquote>
+          <div class="who"><span class="av" aria-hidden="true">H</span><div><b>Harmony Harris</b><span>Google review &middot; 5&#9733;</span></div></div>
+        </div>
+        <div class="rev">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>&ldquo;John has helped me out several times without charging me a thing when it was something small. You just don't find that anymore. Trustworthy and kind.&rdquo;</blockquote>
+          <div class="who"><span class="av" aria-hidden="true">C</span><div><b>Christiane Wegler</b><span>Google review &middot; 5&#9733;</span></div></div>
+        </div>
+        <div class="rev">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>&ldquo;10/10. Top-notch work at fair charges &mdash; exactly what you hope for and rarely get. They've gained a loyal customer in me.&rdquo;</blockquote>
+          <div class="who"><span class="av" aria-hidden="true">K</span><div><b>Kay Nunnally</b><span>Google review &middot; 5&#9733;</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT / CTA -->
+  <section class="wrap reveal">
+    <div class="visit-grid">
+      <div>
+        <span class="kicker">Come by</span>
+        <h2>Bring it in &mdash; we'll take it from here.</h2>
+        <p class="lead">Call or text and we'll get you scheduled. Tell us what the car's doing and we'll let you know what to expect before you drop it off.</p>
+        <div class="cta-actions">
+          <a class="btn btn-call btn-lg" href="tel:+17274476573"><span aria-hidden="true">&#9742;</span> Call (727) 447-6573</a>
+          <a class="btn btn-text btn-lg" href="sms:+17274476573"><span aria-hidden="true">&#9993;</span> Text us</a>
+        </div>
+        <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Renz+Auto+Repair+1668+N+Hercules+Ave+Unit+B+Clearwater+FL+33765" target="_blank" rel="noopener">
+          <div class="mimg"><img src="https://images.unsplash.com/photo-1602267774924-38124c047174?auto=format&fit=crop&w=900&h=506&q=68" alt="" loading="lazy"></div>
+          <div class="mbar">
+            <div><b>1668 N Hercules Ave, Unit B</b><span>Clearwater, FL 33765</span></div>
+            <span class="pin">Open in Maps &rsaquo;</span>
+          </div>
+        </a>
+      </div>
+      <div class="infocard">
+        <h3>Renz Auto Repair</h3>
+        <div class="inforow">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.3-7-11a7 7 0 0114 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <div><b>Location</b><a href="https://www.google.com/maps/search/?api=1&query=Renz+Auto+Repair+1668+N+Hercules+Ave+Unit+B+Clearwater+FL+33765" target="_blank" rel="noopener">1668 N Hercules Ave, Unit B<br>Clearwater, FL 33765</a></div>
+        </div>
+        <div class="inforow">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 005 5L15 14l5 2v3a2 2 0 01-2 2A16 16 0 014 5a2 2 0 012-2z"/></svg></span>
+          <div><b>Call</b><a href="tel:+17274476573">(727) 447-6573</a></div>
+        </div>
+        <div class="inforow">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v12H8l-4 3z"/></svg></span>
+          <div><b>Text</b><a href="sms:+17274476573">Text (727) 447-6573</a><span>Send the year, make &amp; model and what it's doing.</span></div>
+        </div>
+        <div class="inforow">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div><b>Scheduling</b><span>Call or text for current availability &mdash; we'll fit you in as soon as we can.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="fcol">
+        <span class="brand-name" style="font-family:'Genos',serif;font-weight:700;font-size:1.7rem;">Renz Auto Repair<small style="display:block;font-family:'Niramit',serif;font-weight:600;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;margin-top:5px;">The Forever Mechanic &middot; Clearwater</small></span>
+        <p style="margin-top:14px;max-width:34ch;">The Clearwater shop drivers keep coming back to &mdash; honest work, careful safety checks, and prices that stay fair.</p>
+      </div>
+      <div class="fcol">
+        <h4>Contact</h4>
+        <a href="tel:+17274476573">(727) 447-6573</a>
+        <a href="sms:+17274476573">Text us</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Renz+Auto+Repair+1668+N+Hercules+Ave+Unit+B+Clearwater+FL+33765" target="_blank" rel="noopener">1668 N Hercules Ave, Unit B<br>Clearwater, FL 33765</a>
+      </div>
+      <div class="fcol">
+        <h4>Service</h4>
+        <a href="#top">Diagnostics</a>
+        <a href="#top">Brakes &amp; Safety</a>
+        <a href="#top">General Repair</a>
+        <a href="#top">Maintenance</a>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>&copy; 2026 Renz Auto Repair &middot; Clearwater, FL</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){e.classList.add('in')});return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} });
+    },{threshold:.12, rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e)});
+  })();
+</script>
+</body>
+</html>
